@@ -1,0 +1,23 @@
+# Phantom Configuration - Keep this file secure! Do not share.
+
+# API Keys (obtain from respective platforms)
+twitter:
+  api_key: "YOUR_TWITTER_API_KEY"
+  api_secret: "YOUR_TWITTER_API_SECRET"
+  access_token: "YOUR_TWITTER_ACCESS_TOKEN"
+  access_token_secret: "YOUR_TWITTER_ACCESS_TOKEN_SECRET"
+  bearer_token: "YOUR_TWITTER_BEARER_TOKEN"  # optional
+
+mastodon:
+  base_url: "https://mastodon.social"  # or your instance
+  access_token: "YOUR_MASTODON_ACCESS_TOKEN"
+
+openai:
+  api_key: "YOUR_OPENAI_API_KEY"  # for GPT-3.5/4 (paid)
+  model: "gpt-3.5-turbo"          # or gpt-4
+
+# Text generation: 'mock', 'gpt2' (local), or 'openai'
+text_generator: "mock"  # change to 'openai' or 'gpt2' to enable real AI
+
+# Safety: require confirmation for every real action
+require_confirmation: true
