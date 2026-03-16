@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 PHANTOM - Real Social Media Impersonation Engine
-Version 2.0 - EDUCATIONAL USE ONLY
+EDUCATIONAL USE ONLY
+Author: Phoenix/Minthol
 """
 
 import os
